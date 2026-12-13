@@ -1,8 +1,8 @@
-# Hexagonal Map Routing - Algorithms and Data Structures Project 2024-25
+# Hexagonal Map Pathfinding - Algorithms and Data Structures Project 2024-25
 
 [![C](https://img.shields.io/badge/C-11-A8B9CC)](https://en.cppreference.com/w/c/11) [![Algorithm](https://img.shields.io/badge/Algorithm-Dijkstra-2E7D32)](https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm) [![Map](https://img.shields.io/badge/Map-Hexagonal-6A1B9A)](https://www.redblobgames.com/grids/hexagons/) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow)](LICENSE) [![Politecnico di Milano](https://img.shields.io/badge/Politecnico_di_Milano-API_2024--25-1D3C6E)](https://www.polimi.it/)
 
-**Progetto di Algoritmi e Strutture Dati** (Algorithms and Data Structures Project), the final project of the course **Algoritmi e Principi dell'Informatica** (Algorithms and Principles of Computer Science) at Politecnico di Milano, academic year 2024-25.
+**Algorithms and Data Structures Project** (Progetto di Algoritmi e Strutture Dati), the final project of the course **Algorithms and Principles of Computer Science** (Algoritmi e Principi dell'Informatica) at Politecnico di Milano, academic year 2024-25.
 
 Professor: Matteo Pradella
 
