@@ -8,14 +8,14 @@ Professor: Matteo Pradella
 
 ## Overview
 
-A C program that computes minimum-cost routes on a map of hexagonal tiles. Each tile has a traversal cost, and tiles can be connected by air routes. The program reads commands from standard input and answers each one on standard output:
+A C program that finds minimum-cost paths on a map of hexagonal tiles. Each tile has a traversal cost, and tiles can be connected by air routes. The program reads commands from standard input and answers each one on standard output:
 
 | Command | Description |
 |---------|-------------|
 | `init <columns> <rows>` | creates a new map with every tile cost set to 1 |
 | `change_cost <x> <y> <v> <radius>` | changes the cost of the tiles within `radius` of `(x, y)`, scaled by distance |
 | `toggle_air_route <x1> <y1> <x2> <y2>` | adds the air route from one tile to another, or removes it if it already exists |
-| `travel_cost <xs> <ys> <xd> <yd>` | prints the minimum cost from source to destination, or `-1` if unreachable |
+| `travel_cost <xs> <ys> <xd> <yd>` | prints the minimum cost from source to destination, or `-1` if it is unreachable or the coordinates are invalid |
 
 The program is graded on correctness and on the memory and CPU time used by the official test cases. The full specification is in [documents/Specifica_2024-2025.pdf](documents/Specifica_2024-2025.pdf).
 
